@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Add a new habit to your daily routine.">
+  <title>HabitFlow | Add a Habit</title>
+  <link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body data-page="add">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">H</span><span>Habit<span class="brand-accent">Flow</span></span></a><p class="sidebar-label">WORKSPACE</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html"><span class="nav-icon">⌂</span> Dashboard</a><a class="nav-link" href="habits.html"><span class="nav-icon">✓</span> My Habits</a><a class="nav-link active" href="add-habit.html"><span class="nav-icon">＋</span> Add New Habit</a><a class="nav-link" href="progress.html"><span class="nav-icon">▥</span> Progress</a><a class="nav-link" href="about.html"><span class="nav-icon">ⓘ</span> About</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="sidebar-note"><span class="note-spark">✦</span><strong>Start small.</strong><p>Choose a habit you can repeat consistently.</p></div><p class="copyright">© 2026 HabitFlow</p></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><p class="eyebrow" id="today-label">YOUR DAILY SPACE</p><h1>Add New Habit</h1></div><a class="avatar" href="about.html" aria-label="About HabitFlow">HF</a></header>
+      <section class="welcome-row"><div><p class="eyebrow">BUILD YOUR ROUTINE</p><h2>One good habit at a time.</h2><p class="muted">Give your new habit a name and make it part of your day.</p></div></section>
+      <section class="form-layout">
+        <article class="panel form-panel">
+          <div class="section-heading"><div><p class="eyebrow">NEW ROUTINE</p><h3>Habit details</h3></div><span class="form-star">✦</span></div>
+          <form id="habit-form" novalidate>
+            <div class="form-group"><label for="habit-name">Habit name <span class="required">*</span></label><input id="habit-name" name="habitName" type="text" maxlength="45" placeholder="e.g. Read for 20 minutes" required><small class="field-hint">Choose a short, clear action (maximum 45 characters).</small><small class="error-message" id="name-error"></small></div>
+            <div class="form-row">
+              <div class="form-group"><label for="habit-category">Category</label><select id="habit-category" name="category"><option value="Health">Health</option><option value="Learning">Learning</option><option value="Mindfulness">Mindfulness</option><option value="Fitness">Fitness</option><option value="Productivity">Productivity</option><option value="Other">Other</option></select></div>
+              <div class="form-group"><label for="habit-icon">Choose an icon</label><select id="habit-icon" name="icon"><option value="📚">📚 Book</option><option value="💧">💧 Water</option><option value="🏃">🏃 Running</option><option value="🧘">🧘 Meditation</option><option value="✍️">✍️ Writing</option><option value="🌱">🌱 Personal growth</option><option value="🎯">🎯 Focus</option><option value="💤">💤 Sleep</option></select></div>
+            </div>
+            <div class="form-group"><label for="habit-description">Why is this habit important? <span class="optional">(optional)</span></label><textarea id="habit-description" name="description" rows="3" maxlength="140" placeholder="Add a little reminder for yourself..."></textarea></div>
+            <div class="form-actions"><button class="button button-primary" type="submit">Create habit <span>→</span></button><a class="button button-quiet" href="habits.html">Cancel</a></div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </article>
+        <aside class="tip-card"><span class="tip-icon">✦</span><p class="eyebrow">A GENTLE REMINDER</p><h3>Make it easy to begin.</h3><p>Start with a habit that fits naturally into your day. You can always build on it later.</p><div class="tip-divider"></div><strong>Progress over perfection.</strong></aside>
+      </section>
+      <footer class="page-footer">Your next chapter starts now <span>✦</span></footer>
+    </main>
+  </div>
+</body>
+</html>

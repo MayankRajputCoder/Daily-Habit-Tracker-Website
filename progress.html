@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review your habit completion progress.">
+  <title>HabitFlow | Progress</title>
+  <link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body data-page="progress">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">H</span><span>Habit<span class="brand-accent">Flow</span></span></a><p class="sidebar-label">WORKSPACE</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html"><span class="nav-icon">⌂</span> Dashboard</a><a class="nav-link" href="habits.html"><span class="nav-icon">✓</span> My Habits</a><a class="nav-link" href="add-habit.html"><span class="nav-icon">＋</span> Add New Habit</a><a class="nav-link active" href="progress.html"><span class="nav-icon">▥</span> Progress</a><a class="nav-link" href="about.html"><span class="nav-icon">ⓘ</span> About</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="sidebar-note"><span class="note-spark">✦</span><strong>Notice your growth.</strong><p>Every check mark is evidence of effort.</p></div><p class="copyright">© 2026 HabitFlow</p></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><p class="eyebrow" id="today-label">YOUR DAILY SPACE</p><h1>Progress</h1></div><a class="avatar" href="about.html" aria-label="About HabitFlow">HF</a></header>
+      <section class="welcome-row"><div><p class="eyebrow">LOOK HOW FAR YOU'VE COME</p><h2>Your consistency counts.</h2><p class="muted">A simple view of your habit activity over the last seven days.</p></div></section>
+      <section class="stats-grid">
+        <article class="stat-card"><div class="stat-top"><span class="stat-icon lavender">✓</span><span class="stat-caption">THIS WEEK</span></div><strong class="stat-number" id="week-completions">0</strong><p class="stat-description">Completed habits</p></article>
+        <article class="stat-card"><div class="stat-top"><span class="stat-icon mint">%</span><span class="stat-caption">WEEKLY RATE</span></div><strong class="stat-number" id="week-rate">0%</strong><p class="stat-description">Average completion</p></article>
+        <article class="stat-card"><div class="stat-top"><span class="stat-icon peach">✦</span><span class="stat-caption">BEST DAY</span></div><strong class="stat-number stat-number-small" id="best-day">—</strong><p class="stat-description">Most habits completed</p></article>
+      </section>
+      <section class="panel chart-panel">
+        <div class="section-heading"><div><p class="eyebrow">LAST 7 DAYS</p><h3>Weekly activity</h3></div><span class="soft-pill">Updated daily</span></div>
+        <div class="week-chart" id="week-chart" aria-label="Weekly habit completion chart"></div>
+        <div class="chart-legend"><span><i></i> Completed habits</span><span id="chart-total">0 completions this week</span></div>
+      </section>
+      <section class="panel insight-panel"><span class="insight-icon">✧</span><div><p class="eyebrow">KEEP GOING</p><h3 id="progress-message">Your progress is waiting to be made.</h3><p class="muted" id="progress-submessage">Complete a habit today to add your first step to this week's activity.</p></div></section>
+      <footer class="page-footer">Celebrate every small win <span>✦</span></footer>
+    </main>
+  </div>
+</body>
+</html>

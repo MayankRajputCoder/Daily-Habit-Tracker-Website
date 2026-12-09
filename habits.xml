@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <name>HabitFlow - Daily Habit Tracker</name>
+  <purpose>A simple website that helps users create daily habits, mark them complete and review their weekly progress.</purpose>
+  <technology>
+    <frontend>HTML5</frontend>
+    <styling>CSS3</styling>
+    <scripting>JavaScript</scripting>
+    <dataFormat>XML</dataFormat>
+    <storage>Browser LocalStorage</storage>
+  </technology>
+  <features>
+    <feature>Create and manage personal habits</feature>
+    <feature>Mark a habit as completed for the current day</feature>
+    <feature>Calculate daily and weekly completion statistics</feature>
+    <feature>Validate the new habit form</feature>
+    <feature>Save habit data in browser LocalStorage</feature>
+  </features>
+  <sampleHabits>
+    <habit id="sample-1">
+      <name>Read for 20 minutes</name>
+      <category>Learning</category>
+      <icon>📚</icon>
+    </habit>
+    <habit id="sample-2">
+      <name>Drink enough water</name>
+      <category>Health</category>
+      <icon>💧</icon>
+    </habit>
+    <habit id="sample-3">
+      <name>Take a short walk</name>
+      <category>Fitness</category>
+      <icon>🏃</icon>
+    </habit>
+  </sampleHabits>
+</project>

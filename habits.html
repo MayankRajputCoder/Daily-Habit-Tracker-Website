@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View and manage your daily habits.">
+  <title>HabitFlow | My Habits</title>
+  <link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body data-page="habits">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">H</span><span>Habit<span class="brand-accent">Flow</span></span></a>
+      <p class="sidebar-label">WORKSPACE</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html"><span class="nav-icon">⌂</span> Dashboard</a>
+        <a class="nav-link active" href="habits.html"><span class="nav-icon">✓</span> My Habits</a>
+        <a class="nav-link" href="add-habit.html"><span class="nav-icon">＋</span> Add New Habit</a>
+        <a class="nav-link" href="progress.html"><span class="nav-icon">▥</span> Progress</a>
+        <a class="nav-link" href="about.html"><span class="nav-icon">ⓘ</span> About</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="sidebar-note"><span class="note-spark">✦</span><strong>Keep showing up.</strong><p>Track the actions that move you forward.</p></div><p class="copyright">© 2026 HabitFlow</p></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><p class="eyebrow" id="today-label">YOUR DAILY SPACE</p><h1>My Habits</h1></div><a class="avatar" href="about.html" aria-label="About HabitFlow">HF</a></header>
+      <section class="welcome-row"><div><p class="eyebrow">YOUR PERSONAL ROUTINE</p><h2>Make it a habit.</h2><p class="muted">Check off each habit as you complete it today.</p></div><a class="button button-primary" href="add-habit.html">＋ Add a habit</a></section>
+      <section class="panel">
+        <div class="section-heading"><div><p class="eyebrow">YOUR CHECKLIST</p><h3>All habits</h3></div><span class="soft-pill" id="habit-count-pill">0 habits</span></div>
+        <div id="all-habits-list" class="habit-list"></div>
+        <div id="habits-empty" class="empty-state hidden"><span>☀</span><h4>No habits yet</h4><p>Create a habit to start tracking your daily routine.</p><a class="button button-primary button-small" href="add-habit.html">Create a habit</a></div>
+      </section>
+      <footer class="page-footer">One day at a time <span>✦</span></footer>
+    </main>
+  </div>
+</body>
+</html>
